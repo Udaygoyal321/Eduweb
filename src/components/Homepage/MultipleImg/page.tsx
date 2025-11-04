@@ -111,6 +111,19 @@ const MultipleImg = () => {
               className="absolute inset-0 w-full h-full object-contain opacity-0 group-hover:opacity-100 transition-opacity duration-500"
             />
           </div>
+
+          <div className="relative group left-[385px]">
+            <img
+              src="/images/franceImg.png"
+              alt="Auckland Skyline1"
+              className="w-full h-auto object-contain shadow-2xl rounded-3xl shadow-gray-300"
+            />
+            <img
+              src="/images/franceHovImg.png"
+              alt="Auckland Skyline Hover1"
+              className="absolute inset-0 w-full h-full object-contain opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+            />
+          </div>
         </div>
       </div>
 

@@ -55,7 +55,7 @@ const Mabout3: React.FC = () => {
       <div className="w-[90%] mx-auto mt-8 p-4">
         <div className="space-y-8">
           {/* Anjan Singh */}
-          <div className="bg-white rounded-br-[60px] rounded-tl-[70px] shadow-[0_0_25px_rgba(0,0,0,0.15)] overflow-hidden">
+          {/* <div className="bg-white rounded-br-[60px] rounded-tl-[70px] shadow-[0_0_25px_rgba(0,0,0,0.15)] overflow-hidden">
             <div className="flex flex-col">
               <div className="w-full flex justify-center items-start">
                 <div className="overflow-hidden">
@@ -95,7 +95,7 @@ const Mabout3: React.FC = () => {
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
 
           {/* Paramdip Singh */}
           <div className="bg-white rounded-br-[40px] rounded-tl-[70px] shadow-[0_0_25px_rgba(0,0,0,0.15)] overflow-hidden">
