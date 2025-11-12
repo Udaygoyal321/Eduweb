@@ -104,7 +104,7 @@ export default function TC1Page0 () {
           className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#545454] leading-snug"
           style={{ fontFamily: "Space Grotesk" }}
         >
-          Top Career Opportunities in Canada
+          Top Career Opportunities in Australia
         </h1>
 
         <p
